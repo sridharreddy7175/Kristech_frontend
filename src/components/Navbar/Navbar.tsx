@@ -12,7 +12,7 @@ const AppNavbar = () => {
   };
 
   return (
-    <BsNavbar expand="lg" className="pt-3 pb-3">
+    <BsNavbar  expand="lg" sticky="top" className="pt-3 pb-3 bg-white shadow-sm">
       <Container>
         {/* Logo */}
         <BsNavbar.Brand

@@ -73,7 +73,7 @@ const Footer = () => {
 
               <li>
                 <i className="fa-solid fa-envelope"></i>
-                <span>lakshmireddy@chipnest.in</span>
+                <span>hr@kristechservices.com</span>
               </li>
             </ul>
           </Col>
